@@ -1,0 +1,4 @@
+pyjwt>=2
+fastapi
+uvicorn
+httpx
